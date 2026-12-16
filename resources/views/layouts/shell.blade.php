@@ -41,7 +41,7 @@
 
       <main
         x-bind:class="navOpen && 'max-lg:overflow-hidden'"
-        @class(['relative min-w-0 overflow-y-auto print:overflow-visible', 'flex flex-col' => isset($footer)])
+        @class(['relative min-w-0 overflow-x-clip overflow-y-auto print:overflow-visible', 'flex flex-col' => isset($footer)])
       >
         <header class="flex shrink-0 flex-wrap items-center gap-x-2 gap-y-1.5 sm:gap-x-3.5 border-b border-topbar-hairline bg-topbar px-4 pt-2.5 pb-3 sm:px-6 lg:h-14 lg:flex-nowrap lg:py-0 print:hidden">
           <x-menu-button />

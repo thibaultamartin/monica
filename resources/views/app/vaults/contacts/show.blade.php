@@ -149,13 +149,13 @@
     ])
   @elseif ($viewModel->onOverview())
     <div class="grid items-start gap-5 lg:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)]">
-      <div class="flex flex-col gap-5">
+      <div class="flex min-w-0 flex-col gap-5">
         @include('app.vaults.contacts._keep-in-touch', ['viewModel' => $viewModel])
 
         @include('app.vaults.contacts._timeline-section', ['viewModel' => $viewModel])
       </div>
 
-      <div class="flex flex-col gap-5">
+      <div class="flex min-w-0 flex-col gap-5">
         @include('app.vaults.contacts._immediate-family', ['family' => $viewModel->immediateFamily()])
 
         @if ($groups = $viewModel->groups())
