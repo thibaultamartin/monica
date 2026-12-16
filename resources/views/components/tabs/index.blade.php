@@ -11,7 +11,7 @@
 @php
   $layout = match ($orientation) {
       'vertical' => 'flex flex-col gap-px',
-      default => 'flex items-end gap-0.5 overflow-x-auto [scrollbar-width:none] shadow-[inset_0_-1px_0_var(--color-hairline)]',
+      default => 'flex flex-wrap items-end gap-0.5 shadow-[inset_0_-1px_0_var(--color-hairline)]',
   };
 @endphp
 

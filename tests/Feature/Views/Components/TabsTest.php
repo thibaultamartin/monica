@@ -60,4 +60,13 @@ class TabsTest extends TestCase
         $rendered->assertDontSee('role="tab"', escape: false);
         $rendered->assertDontSee('aria-selected=', escape: false);
     }
+
+    #[Test]
+    public function a_row_that_runs_out_of_width_wraps_instead_of_scrolling_sideways(): void
+    {
+        $rendered = $this->blade('<x-tabs><x-tabs.item href="/general">General</x-tabs.item></x-tabs>');
+
+        $rendered->assertSee('flex-wrap', escape: false);
+        $rendered->assertDontSee('overflow-x-auto', escape: false);
+    }
 }

@@ -74,7 +74,7 @@
     </span>
   </{{ $isLink ? 'a' : 'div' }}>
 
-  <div class="relative flex flex-none items-center gap-2 max-sm:ms-auto">
+  <div class="relative flex flex-none flex-wrap items-center justify-end gap-2 max-sm:ms-auto max-sm:w-full">
     @include('app.vaults.reminders._answers', ['row' => $row])
 
     <x-actions-menu variant="ghost" :text="__('More')" :label="__('More actions for :name', ['name' => $row->text()])">

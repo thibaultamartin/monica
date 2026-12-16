@@ -512,6 +512,20 @@ class ContactControllerTest extends TestCase
     }
 
     #[Test]
+    public function it_keeps_the_contact_page_inside_the_viewport_on_mobile(): void
+    {
+        $user = User::factory()->create();
+        $vault = $this->vaultReadyForContacts($user);
+        $michael = $this->contact($vault, 'Michael', 'Scott');
+
+        $this->actingAs($user)->get(route('contacts.show', ['vault' => $vault, 'contact' => $michael]))
+            ->assertStatus(200)
+            // Grid columns must be able to shrink below their content width,
+            // otherwise the tab strip forces the page to scroll sideways.
+            ->assertSee('flex min-w-0 flex-col gap-5', escape: false);
+    }
+
+    #[Test]
     public function it_draws_the_markdown_of_a_note_on_the_contact_page(): void
     {
         Queue::fake();

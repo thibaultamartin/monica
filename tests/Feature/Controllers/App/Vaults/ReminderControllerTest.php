@@ -52,6 +52,20 @@ class ReminderControllerTest extends TestCase
     }
 
     #[Test]
+    public function the_actions_of_a_reminder_wrap_under_the_text_on_a_narrow_screen(): void
+    {
+        $user = User::factory()->create(['timezone' => 'Europe/Paris']);
+        $vault = Vault::factory()->create(['account_id' => $user->account_id]);
+        $rule = $this->ruleAbout($user, $vault, 'Michael', 'Scott');
+        $this->deadline($rule, -2);
+
+        $response = $this->actingAs($user)->get(route('reminders.index', ['vault' => $vault]));
+
+        $response->assertStatus(200);
+        $response->assertSee('max-sm:w-full', escape: false);
+    }
+
+    #[Test]
     public function it_deletes_the_reminder_and_leaves_the_date_on_the_record(): void
     {
         Queue::fake();
