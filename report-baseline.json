@@ -1,0 +1,461 @@
+{
+  "320": {
+    "afterLoginUrl": "http://127.0.0.1:8000/vaults",
+    "vaultBase": "/vaults/personal",
+    "dashboard": {
+      "url": "/vaults/personal",
+      "innerWidth": 320,
+      "scrollWidth": 320,
+      "clientWidth": 320,
+      "horizontalOverflow": 0,
+      "docScrollable": 0,
+      "mainScrollable": 0,
+      "offenders": [
+        {
+          "tag": "span",
+          "cls": "sr-only",
+          "w": 371
+        },
+        {
+          "tag": "span",
+          "cls": "sr-only",
+          "w": 362
+        }
+      ]
+    },
+    "contacts": {
+      "url": "/vaults/personal/contacts/all",
+      "innerWidth": 320,
+      "scrollWidth": 320,
+      "clientWidth": 320,
+      "horizontalOverflow": 0,
+      "docScrollable": 0,
+      "mainScrollable": 0,
+      "offenders": [
+        {
+          "tag": "div",
+          "cls": "overflow-x-auto",
+          "w": 760
+        },
+        {
+          "tag": "table",
+          "cls": "w-full min-w-190 border-collapse text-left rtl:text-right",
+          "w": 760
+        },
+        {
+          "tag": "thead",
+          "cls": "",
+          "w": 760
+        },
+        {
+          "tag": "tr",
+          "cls": "border-b border-hairline",
+          "w": 760
+        },
+        {
+          "tag": "tbody",
+          "cls": "",
+          "w": 760
+        },
+        {
+          "tag": "tr",
+          "cls": "",
+          "w": 760
+        },
+        {
+          "tag": "th",
+          "cls": "px-4 pt-4 pb-1.5 text-start font-normal",
+          "w": 760
+        },
+        {
+          "tag": "span",
+          "cls": "flex items-center gap-2",
+          "w": 728
+        }
+      ]
+    },
+    "contact": {
+      "url": "/vaults/personal/contacts/chandler-bing",
+      "innerWidth": 320,
+      "scrollWidth": 320,
+      "clientWidth": 320,
+      "horizontalOverflow": 0,
+      "docScrollable": 0,
+      "mainScrollable": 251,
+      "offenders": [
+        {
+          "tag": "main",
+          "cls": "relative min-w-0 overflow-y-auto print:overflow-visible",
+          "w": 571
+        },
+        {
+          "tag": "div",
+          "cls": "w-full px-4 pt-6 sm:px-6 sm:pt-7 print:max-w-none print:p-0 mx-auto flex w-full flex-col gap-4 max-w",
+          "w": 399
+        },
+        {
+          "tag": "div",
+          "cls": "flex items-end gap-0.5 overflow-x-auto [scrollbar-width:none] shadow-[inset_0_-1px_0_var(--color-hai",
+          "w": 702
+        },
+        {
+          "tag": "div",
+          "cls": "grid items-start gap-5 lg:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)]",
+          "w": 383
+        },
+        {
+          "tag": "div",
+          "cls": "flex flex-col gap-5",
+          "w": 383
+        },
+        {
+          "tag": "div",
+          "cls": "flex flex-col gap-3 empty:hidden",
+          "w": 383
+        },
+        {
+          "tag": "section",
+          "cls": "flex flex-col gap-5",
+          "w": 383
+        },
+        {
+          "tag": "div",
+          "cls": "flex flex-wrap items-end justify-between gap-3 px-0.5",
+          "w": 383
+        }
+      ]
+    },
+    "contact-edit": {
+      "url": "/vaults/personal/contacts/chandler-bing/edit",
+      "innerWidth": 320,
+      "scrollWidth": 320,
+      "clientWidth": 320,
+      "horizontalOverflow": 0,
+      "docScrollable": 0,
+      "mainScrollable": 0,
+      "offenders": [
+        {
+          "tag": "section",
+          "cls": "rounded-lg border shadow-panel overflow-hidden border-hairline bg-canvas",
+          "w": 375
+        },
+        {
+          "tag": "div",
+          "cls": "p-4",
+          "w": 375
+        },
+        {
+          "tag": "div",
+          "cls": "flex flex-wrap items-center gap-5",
+          "w": 359
+        }
+      ]
+    },
+    "settings": {
+      "url": "/vaults/personal/settings",
+      "innerWidth": 320,
+      "scrollWidth": 320,
+      "clientWidth": 320,
+      "horizontalOverflow": 0,
+      "docScrollable": 0,
+      "mainScrollable": 0,
+      "offenders": []
+    }
+  },
+  "375": {
+    "afterLoginUrl": "http://127.0.0.1:8000/vaults",
+    "vaultBase": "/vaults/personal",
+    "dashboard": {
+      "url": "/vaults/personal",
+      "innerWidth": 375,
+      "scrollWidth": 375,
+      "clientWidth": 375,
+      "horizontalOverflow": 0,
+      "docScrollable": 0,
+      "mainScrollable": 0,
+      "offenders": []
+    },
+    "contacts": {
+      "url": "/vaults/personal/contacts/all",
+      "innerWidth": 375,
+      "scrollWidth": 375,
+      "clientWidth": 375,
+      "horizontalOverflow": 0,
+      "docScrollable": 0,
+      "mainScrollable": 0,
+      "offenders": [
+        {
+          "tag": "div",
+          "cls": "overflow-x-auto",
+          "w": 760
+        },
+        {
+          "tag": "table",
+          "cls": "w-full min-w-190 border-collapse text-left rtl:text-right",
+          "w": 760
+        },
+        {
+          "tag": "thead",
+          "cls": "",
+          "w": 760
+        },
+        {
+          "tag": "tr",
+          "cls": "border-b border-hairline",
+          "w": 760
+        },
+        {
+          "tag": "tbody",
+          "cls": "",
+          "w": 760
+        },
+        {
+          "tag": "tr",
+          "cls": "",
+          "w": 760
+        },
+        {
+          "tag": "th",
+          "cls": "px-4 pt-4 pb-1.5 text-start font-normal",
+          "w": 760
+        },
+        {
+          "tag": "span",
+          "cls": "flex items-center gap-2",
+          "w": 728
+        }
+      ]
+    },
+    "contact": {
+      "url": "/vaults/personal/contacts/chandler-bing",
+      "innerWidth": 375,
+      "scrollWidth": 375,
+      "clientWidth": 375,
+      "horizontalOverflow": 0,
+      "docScrollable": 0,
+      "mainScrollable": 196,
+      "offenders": [
+        {
+          "tag": "main",
+          "cls": "relative min-w-0 overflow-y-auto print:overflow-visible",
+          "w": 571
+        },
+        {
+          "tag": "div",
+          "cls": "w-full px-4 pt-6 sm:px-6 sm:pt-7 print:max-w-none print:p-0 mx-auto flex w-full flex-col gap-4 max-w",
+          "w": 399
+        },
+        {
+          "tag": "div",
+          "cls": "flex items-end gap-0.5 overflow-x-auto [scrollbar-width:none] shadow-[inset_0_-1px_0_var(--color-hai",
+          "w": 702
+        },
+        {
+          "tag": "div",
+          "cls": "grid items-start gap-5 lg:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)]",
+          "w": 383
+        },
+        {
+          "tag": "div",
+          "cls": "flex flex-col gap-5",
+          "w": 383
+        },
+        {
+          "tag": "div",
+          "cls": "flex flex-col gap-3 empty:hidden",
+          "w": 383
+        },
+        {
+          "tag": "section",
+          "cls": "flex flex-col gap-5",
+          "w": 383
+        },
+        {
+          "tag": "div",
+          "cls": "flex flex-wrap items-end justify-between gap-3 px-0.5",
+          "w": 383
+        }
+      ]
+    },
+    "contact-edit": {
+      "url": "/vaults/personal/contacts/chandler-bing/edit",
+      "innerWidth": 375,
+      "scrollWidth": 375,
+      "clientWidth": 375,
+      "horizontalOverflow": 0,
+      "docScrollable": 0,
+      "mainScrollable": 0,
+      "offenders": []
+    },
+    "settings": {
+      "url": "/vaults/personal/settings",
+      "innerWidth": 375,
+      "scrollWidth": 375,
+      "clientWidth": 375,
+      "horizontalOverflow": 0,
+      "docScrollable": 0,
+      "mainScrollable": 0,
+      "offenders": []
+    }
+  },
+  "430": {
+    "afterLoginUrl": "http://127.0.0.1:8000/vaults",
+    "vaultBase": "/vaults/personal",
+    "dashboard": {
+      "url": "/vaults/personal",
+      "innerWidth": 430,
+      "scrollWidth": 430,
+      "clientWidth": 430,
+      "horizontalOverflow": 0,
+      "docScrollable": 0,
+      "mainScrollable": 0,
+      "offenders": []
+    },
+    "contacts": {
+      "url": "/vaults/personal/contacts/all",
+      "innerWidth": 430,
+      "scrollWidth": 430,
+      "clientWidth": 430,
+      "horizontalOverflow": 0,
+      "docScrollable": 0,
+      "mainScrollable": 0,
+      "offenders": [
+        {
+          "tag": "div",
+          "cls": "overflow-x-auto",
+          "w": 760
+        },
+        {
+          "tag": "table",
+          "cls": "w-full min-w-190 border-collapse text-left rtl:text-right",
+          "w": 760
+        },
+        {
+          "tag": "thead",
+          "cls": "",
+          "w": 760
+        },
+        {
+          "tag": "tr",
+          "cls": "border-b border-hairline",
+          "w": 760
+        },
+        {
+          "tag": "tbody",
+          "cls": "",
+          "w": 760
+        },
+        {
+          "tag": "tr",
+          "cls": "",
+          "w": 760
+        },
+        {
+          "tag": "th",
+          "cls": "px-4 pt-4 pb-1.5 text-start font-normal",
+          "w": 760
+        },
+        {
+          "tag": "span",
+          "cls": "flex items-center gap-2",
+          "w": 728
+        }
+      ]
+    },
+    "contact": {
+      "url": "/vaults/personal/contacts/chandler-bing",
+      "innerWidth": 430,
+      "scrollWidth": 430,
+      "clientWidth": 430,
+      "horizontalOverflow": 0,
+      "docScrollable": 0,
+      "mainScrollable": 141,
+      "offenders": [
+        {
+          "tag": "main",
+          "cls": "relative min-w-0 overflow-y-auto print:overflow-visible",
+          "w": 571
+        },
+        {
+          "tag": "div",
+          "cls": "flex items-end gap-0.5 overflow-x-auto [scrollbar-width:none] shadow-[inset_0_-1px_0_var(--color-hai",
+          "w": 702
+        }
+      ]
+    },
+    "contact-edit": {
+      "url": "/vaults/personal/contacts/chandler-bing/edit",
+      "innerWidth": 430,
+      "scrollWidth": 430,
+      "clientWidth": 430,
+      "horizontalOverflow": 0,
+      "docScrollable": 0,
+      "mainScrollable": 0,
+      "offenders": []
+    },
+    "settings": {
+      "url": "/vaults/personal/settings",
+      "innerWidth": 430,
+      "scrollWidth": 430,
+      "clientWidth": 430,
+      "horizontalOverflow": 0,
+      "docScrollable": 0,
+      "mainScrollable": 0,
+      "offenders": []
+    }
+  },
+  "1280": {
+    "afterLoginUrl": "http://127.0.0.1:8000/vaults",
+    "vaultBase": "/vaults/personal",
+    "dashboard": {
+      "url": "/vaults/personal",
+      "innerWidth": 1280,
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "horizontalOverflow": 0,
+      "docScrollable": 0,
+      "mainScrollable": 0,
+      "offenders": []
+    },
+    "contacts": {
+      "url": "/vaults/personal/contacts/all",
+      "innerWidth": 1280,
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "horizontalOverflow": 0,
+      "docScrollable": 0,
+      "mainScrollable": 0,
+      "offenders": []
+    },
+    "contact": {
+      "url": "/vaults/personal/contacts/chandler-bing",
+      "innerWidth": 1280,
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "horizontalOverflow": 0,
+      "docScrollable": 0,
+      "mainScrollable": 0,
+      "offenders": []
+    },
+    "contact-edit": {
+      "url": "/vaults/personal/contacts/chandler-bing/edit",
+      "innerWidth": 1280,
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "horizontalOverflow": 0,
+      "docScrollable": 0,
+      "mainScrollable": 0,
+      "offenders": []
+    },
+    "settings": {
+      "url": "/vaults/personal/settings",
+      "innerWidth": 1280,
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "horizontalOverflow": 0,
+      "docScrollable": 0,
+      "mainScrollable": 0,
+      "offenders": []
+    }
+  }
+}
